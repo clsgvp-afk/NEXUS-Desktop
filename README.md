@@ -2,7 +2,7 @@
 
 **by gvpcls**
 
-NEXUS Desktop adds a customizable Dynamic Island to Windows 11 with music controls, lyrics, weather, notes and desktop widgets. It also includes keyboard shortcuts for switching apps, workspace shortcuts and performance tools. Optional Windhawk modules style the native taskbar, animate its icons and make compatible windows translucent.
+NEXUS Desktop adds a customizable Dynamic Island to Windows 11 with music controls, lyrics, weather, notes and desktop widgets. It also includes keyboard shortcuts for switching apps, workspace shortcuts and performance tools. Optional Windhawk modules style the native taskbar and animate its icons.
 
 ## Install
 
